@@ -6,7 +6,7 @@ Figure 1 - InterSCSimulator.
 
 Table of Contents
 
-1. Installing InterSCSimulator - https://github.com/ezambomsantana/smart-city-simulator/wiki/Installation
+1. Installing InterSCSimulator -https://github.com/ezambomsantana/smart_city_model/wiki/InterSCSimulator-Installation
 2. Running InterSCSimulator - https://github.com/ezambomsantana/smart-city-simulator/wiki/Running
 3. InterSCSimulator Scenarios - https://github.com/ezambomsantana/smart-city-simulator/wiki/Scenarios
 4. SCSimulator Actors - https://github.com/ezambomsantana/smart-city-simulator/wiki/Actors
