@@ -11,3 +11,12 @@ To install Sim-Diasca on Linux follow these steps:
 4) Compile the SCSimulator sources running the command make all.
 
 5) To run an example simulation run the command make smart_city_run
+
+## Using Docker
+
+Maybe it is easier to use a docker container using the simulator. We always maintain the last version of the simulator already working on DockerHub, to get this image use the command:
+
+docker pull ezambomsantana/interscsimulator-latest
+
+Dockerfile - https://github.com/ezambomsantana/smart_city_model/blob/master/Dockerfile
+
