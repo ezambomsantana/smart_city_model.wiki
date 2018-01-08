@@ -10,6 +10,7 @@ also, it is possible to create other three optional files:
 
 * metro.xml with the subway graph of the city.
 * buses.xml containing the buses lines of the city.
+* park.csv with park spots in the city graph.
 
 There are some examples scenarios at:
 https://github.com/ezambomsantana/interscsimulator_scenarios
