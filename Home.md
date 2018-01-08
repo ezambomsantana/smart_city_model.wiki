@@ -11,3 +11,5 @@ Table of Contents
 3. InterSCSimulator Architecture - https://github.com/ezambomsantana/smart_city_model/wiki/InterSCSimulator-Archicture
 4. InterSCSimulator Videos - https://github.com/ezambomsantana/smart-city-simulator/wiki/Videos
 
+
+More details of InterSCSimulator are available at the official website: http://interscity.org/software/interscsimulator/
