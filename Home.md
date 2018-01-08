@@ -8,6 +8,6 @@ Table of Contents
 
 1. Installing and Running InterSCSimulator -https://github.com/ezambomsantana/smart_city_model/wiki/InterSCSimulator-Installation
 2. InterSCSimulator Scenarios - https://github.com/ezambomsantana/smart_city_model/wiki/InterSCSimulator-Scenarios
-3. InterSCSimulator Architecture - https://github.com/ezambomsantana/smart-city-simulator/wiki/Actors
+3. InterSCSimulator Architecture - https://github.com/ezambomsantana/smart_city_model/wiki/InterSCSimulator-Archicture
 4. InterSCSimulator Videos - https://github.com/ezambomsantana/smart-city-simulator/wiki/Videos
 
